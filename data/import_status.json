@@ -1,5 +1,5 @@
 {
-  "data_sha256": "420290e1acf95a9fdbbaac05d77c585282a7992cd5ba3cf681ae6cd30f866859",
+  "data_sha256": "7855f77a3f827f3fd135cadc4baa36b8c5e66f66601559a148c3aed82935876d",
   "defensive_personnel_plays": 4256,
   "games": 46,
   "offensive_personnel_plays": 4017,
@@ -10,5 +10,5 @@
     2026
   ],
   "source_errors": [],
-  "updated_utc": "2026-12-08T19:30:16+00:00"
+  "updated_utc": "2026-12-09T12:44:59+00:00"
 }
