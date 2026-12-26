@@ -1,14 +1,14 @@
 {
-  "data_sha256": "5dc37e7374313b19784c31c373f3eacc2a1b5a71825c911b92133f55d56b3c93",
+  "data_sha256": "d4257b9774a98a7043b05081af9e6791f478621ebd0cb357193b5d2130b16375",
   "defensive_personnel_plays": 4256,
-  "games": 48,
+  "games": 49,
   "offensive_personnel_plays": 4017,
-  "plays": 5995,
+  "plays": 6126,
   "seasons": [
     2024,
     2025,
     2026
   ],
   "source_errors": [],
-  "updated_utc": "2026-12-26T07:15:59+00:00"
+  "updated_utc": "2026-12-26T14:13:21+00:00"
 }
